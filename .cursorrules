@@ -1,0 +1,14 @@
+# Project: SAMI PoC (Room Management Service)
+# Tech Stack: Spring Boot 3, Java 17, Gradle Multi-module, H2 In-memory DB.
+
+## Architectural Boundaries (Strict Clean Architecture & DDD)
+1. `domain` module: Pure Java. NO Spring, JPA, or external framework annotations. Contains Entities and Value Objects.
+2. `application` module: Contains Use Cases and interface Ports. Depends ONLY on `domain`.
+3. `infrastructure` module: Implements Ports (JPA Repositories). Depends on `domain` and `application`.
+4. `presentation` module: REST Controllers and Swagger/OpenAPI. Depends ONLY on `application`.
+
+## Coding Standards
+- Logging: Use `spring-boot-starter-log4j2`. Exclude default Logback.
+- Exception Handling: Must use Spring Boot 3 `ProblemDetail` (RFC 7807) with `@RestControllerAdvice`.
+- Dependency Injection: Use Constructor Injection (Lombok `@RequiredArgsConstructor` is allowed outside the domain module).
+- Testing: JUnit 5 and Mockito for Application layer Use Cases.

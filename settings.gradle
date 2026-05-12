@@ -1,0 +1,6 @@
+rootProject.name = 'sami-poc'
+
+include 'domain'
+include 'application'
+include 'infrastructure'
+include 'presentation'

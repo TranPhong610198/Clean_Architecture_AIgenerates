@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.sami.application.service.RoomServiceTest" tests="3" skipped="0" failures="0" errors="0" timestamp="2026-05-12T03:53:49" hostname="-THEMORIARTY-" time="1.247">
+  <properties/>
+  <testcase name="createRoom_Failure_InvalidArea()" classname="com.sami.application.service.RoomServiceTest" time="1.209"/>
+  <testcase name="createRoom_Failure_EmptyRoomNumber()" classname="com.sami.application.service.RoomServiceTest" time="0.007"/>
+  <testcase name="createRoom_Success()" classname="com.sami.application.service.RoomServiceTest" time="0.028"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>
